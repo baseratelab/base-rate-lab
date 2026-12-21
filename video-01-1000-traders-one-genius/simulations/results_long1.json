@@ -1,0 +1,58 @@
+{
+ "seed2026_alive_by_round": [
+  477,
+  246,
+  130,
+  63,
+  28,
+  15,
+  4,
+  1,
+  0,
+  0
+ ],
+ "seed2026_winners": [],
+ "first_seed_with_genius": 2029,
+ "alive_by_round_at_that_seed": [
+  476,
+  235,
+  116,
+  50,
+  26,
+  11,
+  7,
+  3,
+  1,
+  1
+ ],
+ "winners_at_that_seed": [
+  265
+ ],
+ "mc_runs": 10000,
+ "mc_p_at_least_one": 0.6298,
+ "mc_mean_geniuses": 0.9734,
+ "mc_dist": {
+  "0": 0.3702,
+  "1": 0.3788,
+  "2": 0.1759,
+  "3": 0.0599,
+  "4": 0.0129
+ },
+ "exact_p_at_least_one": 0.623576201943276,
+ "N_for_95pct_10_rounds": 3067,
+ "N_for_63pct_20_rounds": 1024500,
+ "fund_managers_5000_10yrs": 0.9924423746035775,
+ "fund_managers_5000_15yrs": 0.14151856085626424,
+ "equity_after_10_wins": 2.5937424601000023,
+ "genius_next10_wins": 6,
+ "genius_equity_after_next10": 3.014761776348975,
+ "skilled55_is_strict_best_among_1000": 0.01235,
+ "skilled55_ties_or_better": 0.0207,
+ "median_best_coin_wins_of_100": 66.0,
+ "median_skilled55_wins_of_100": 55.0,
+ "power_n20": 0.0553341877183905,
+ "power_n100": 0.24149057549224337,
+ "power_n200": 0.3619965395056122,
+ "first_n_power80": 620,
+ "power_n_first80": 0.8017747673687862
+}
