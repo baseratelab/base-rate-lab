@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36719208/README.md)
 # Video 1: "1,000 traders, one genius"
 
 Every number in the video that comes from a simulation is produced by the scripts in `simulations/`.
