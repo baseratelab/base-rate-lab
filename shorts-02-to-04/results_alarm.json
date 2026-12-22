@@ -1,0 +1,14 @@
+{
+ "seed": 2026,
+ "weeks": 1000,
+ "crash_weeks": 50,
+ "rings": 150,
+ "true_alarms": 43,
+ "false_alarms": 107,
+ "missed": 7,
+ "share_real": 0.2866666666666667,
+ "exact_share_real": 0.32142857142857145,
+ "share_real_10000_runs": 0.32286081561368163,
+ "always_silent_accuracy": 0.95,
+ "alarm_accuracy": 0.886
+}

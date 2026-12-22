@@ -1,0 +1,19 @@
+{
+ "seed": 2026,
+ "portfolios": 10000,
+ "share_red": {
+  "day": 0.4886335714285714,
+  "month": 0.44860041666666667,
+  "year": 0.32679,
+  "twenty_years": 0.022000000000000002
+ },
+ "one_path": {
+  "red_days": 2440,
+  "days": 5040,
+  "red_months": 113,
+  "months": 240,
+  "red_years": 5,
+  "years": 20,
+  "final_multiple": 2.7769239359132194
+ }
+}
