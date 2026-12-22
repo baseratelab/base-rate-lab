@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36719208/README.md)
 # Video 1: "1,000 traders, one genius"
 
 Every number in the video that comes from a simulation is produced by the scripts in `simulations/`.
@@ -37,14 +38,15 @@ Seed 2026 produced no trader with 10 correct calls in a row. We tried the next s
 - These are simulations of fair coins and simple models. They show what luck alone can produce; they do not measure any real trader or fund.
 - The "fictional example" screens in the video (magazine cover, course, trading screenshot, subscription offer) are made up.
 - Market figures from S&P Dow Jones Indices come from their published reports (Persistence Scorecard and SPIVA U.S. Scorecard, year-end 2025). Links are in the video description. We did not recompute them.
-- Bill Miller's numbers come from the fund's own shareholder reports filed with the SEC (links below). We did not recompute them. Miller himself described the streak as "a fortunate accident of the calendar" in his shareholder letter (reported by Bloomberg).
+- Bill Miller's numbers come from the fund's own shareholder reports filed with the SEC and from his Q4 2005 letter (links below). We did not recompute them. In that letter, Miller himself called the streak "a fortunate accident of the calendar".
 - Nothing here is financial advice.
 
 ## Sources (not simulated)
 
-- S&P Dow Jones Indices, [Persistence Scorecard, Year-End 2025](https://www.spglobal.com/spdji/en/documents/spiva/persistence-scorecard-year-end-2025.pdf)
-- S&P Dow Jones Indices, [SPIVA U.S. Scorecard, Year-End 2025](https://spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf)
-- Legg Mason Value Trust, Inc., shareholder report for the quarter ended December 31, 2006 (SEC Form N-30B-2). Bill Miller's commentary: calendar 2006 was the first year the fund trailed the S&P 500, after 15 consecutive years of outperformance: [sec.gov](https://www.sec.gov/Archives/edgar/data/0000357235/000095013307000813/w27575nv30bv2.htm)
+- S&P Dow Jones Indices, [Persistence Scorecard, Year-End 2025](https://www.spglobal.com/spdji/en/documents/spiva/persistence-scorecard-year-end-2025.pdf). Of 505 top-quartile U.S. stock funds in 2021, none stayed in the top quartile in each of the next four years; 49% of the top-half large-cap funds of 2023 were still in the top half at the end of 2025
+- S&P Dow Jones Indices, [SPIVA U.S. Scorecard, Year-End 2025](https://spglobal.com/spdji/en/documents/spiva/spiva-us-year-end-2025.pdf). 89.93% of large-cap funds trailed the S&P 500 over 15 years
+- Bill Miller, [Q4 2005 market commentary](https://millervalue.com/letters/515/) (Miller Value Partners letter archive). The fund beat the S&P 500 in each of the 15 calendar years through 2005, and the "fortunate accident of the calendar" quote
+- Legg Mason Value Trust, Inc., shareholder report for the quarter ended December 31, 2006 (SEC Form N-30B-2). Bill Miller's commentary: calendar 2006 was the first year under his sole management that the fund trailed the S&P 500, after 15 consecutive years of outperformance: [sec.gov](https://www.sec.gov/Archives/edgar/data/0000357235/000095013307000813/w27575nv30bv2.htm)
 - Legg Mason Value Trust, Inc., shareholder report for the period ended December 31, 2008 (SEC Form N-30B-2). Calendar 2008: Primary Class -55.05%, S&P 500 -37.00%: [sec.gov](https://sec.gov/Archives/edgar/data/357235/000119312509042218/dn30b2.htm)
 
 ## License
