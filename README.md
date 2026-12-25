@@ -7,6 +7,7 @@ Quantitative finance explained with experiments, not opinions. Every video asks 
 | # | Video | Folder |
 |---|---|---|
 | 1 | 1,000 traders, one genius | [`video-01-1000-traders-one-genius`](video-01-1000-traders-one-genius) |
+| 2 | $10,000, 20 years, two inflation rates | [`video-02-two-inflation-rates`](video-02-two-inflation-rates) |
 
 New experiment every Friday.
 
